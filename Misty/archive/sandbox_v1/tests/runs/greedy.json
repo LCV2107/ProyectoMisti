@@ -1,0 +1,211 @@
+{
+ "name": "greedy",
+ "policy": "greedy",
+ "seed": 7,
+ "completed": true,
+ "story_state": "completed",
+ "day": 7,
+ "time_token": 20,
+ "optional_done": [
+  "c_agustin_charla",
+  "c_agustin_confianza",
+  "c_despedida_amigos",
+  "c_jair_fotos",
+  "c_jair_secreto",
+  "c_picanteria_amigos",
+  "c_valentina_dibujo",
+  "c_valentina_secreto",
+  "e_picanteria",
+  "o_casa_ventana",
+  "o_plaza_catedral"
+ ],
+ "main_done": [
+  "m_arrival",
+  "m_backpack",
+  "m_d1_dinner",
+  "m_dream",
+  "m_excursion",
+  "m_excursion_return",
+  "m_farewell",
+  "m_meet_friends",
+  "m_planning",
+  "m_volcano_lesson",
+  "m_wake"
+ ],
+ "decisions": {
+  "friends_first": "jair",
+  "jair_camera": "rechazada",
+  "lesson_quiz": "correcta",
+  "map_source": "valentina",
+  "prep_level": "parcial",
+  "excursion_pick_1": "observar",
+  "excursion_pick_2": "basura",
+  "excursion_safety": "adelantarse",
+  "altitude_feeling": "mareo",
+  "dream_q1": "peligros",
+  "dream_q2": "historia",
+  "dream_q3": "estructura",
+  "dream_order": [
+   "peligros",
+   "historia",
+   "estructura"
+  ]
+ },
+ "knowledge": [
+  "uso_sillar",
+  "que_es_volcan",
+  "partes_volcan",
+  "historia_misti",
+  "cuidado_entorno",
+  "riesgos_volcanicos"
+ ],
+ "inventory": [
+  "mapa",
+  "agua",
+  "comida",
+  "abrigo",
+  "gorro"
+ ],
+ "relationships": {
+  "valentina": 5,
+  "jair": 5,
+  "agustin": 3
+ },
+ "eco_actions": [
+  "misti_basura"
+ ],
+ "memories": [
+  "fotos_plaza",
+  "picanteria",
+  "dibujo_patios",
+  "picanteria_amigos",
+  "cuaderno_valentina",
+  "excursion",
+  "sueno",
+  "jair_miedo",
+  "agustin_confianza",
+  "despedida_amigos"
+ ],
+ "ending": {
+  "friends": "ambos",
+  "knowledge": "medio",
+  "eco": "algo",
+  "photo": false,
+  "agustin_close": true,
+  "dream_first": "peligros",
+  "said_goodbye": true
+ },
+ "history": [
+  [
+   1,
+   "morning",
+   "m_arrival"
+  ],
+  [
+   1,
+   "afternoon",
+   "c_agustin_charla"
+  ],
+  [
+   1,
+   "evening",
+   "m_d1_dinner"
+  ],
+  [
+   2,
+   "morning",
+   "m_meet_friends"
+  ],
+  [
+   2,
+   "afternoon",
+   "c_jair_fotos"
+  ],
+  [
+   2,
+   "evening",
+   "o_plaza_catedral"
+  ],
+  [
+   2,
+   "evening",
+   "o_casa_ventana"
+  ],
+  [
+   2,
+   "evening",
+   "e_picanteria"
+  ],
+  [
+   3,
+   "morning",
+   "c_valentina_dibujo"
+  ],
+  [
+   3,
+   "afternoon",
+   "m_volcano_lesson"
+  ],
+  [
+   3,
+   "evening",
+   "c_picanteria_amigos"
+  ],
+  [
+   4,
+   "morning",
+   "c_valentina_secreto"
+  ],
+  [
+   4,
+   "afternoon",
+   "m_planning"
+  ],
+  [
+   4,
+   "evening",
+   "m_backpack"
+  ],
+  [
+   5,
+   "morning",
+   "m_excursion"
+  ],
+  [
+   5,
+   "afternoon",
+   "m_excursion_return"
+  ],
+  [
+   5,
+   "evening",
+   "m_dream"
+  ],
+  [
+   6,
+   "morning",
+   "m_wake"
+  ],
+  [
+   6,
+   "afternoon",
+   "c_jair_secreto"
+  ],
+  [
+   6,
+   "evening",
+   "c_agustin_confianza"
+  ],
+  [
+   7,
+   "morning",
+   "c_despedida_amigos"
+  ],
+  [
+   7,
+   "afternoon",
+   "m_farewell"
+  ]
+ ],
+ "catalog_problems": []
+}

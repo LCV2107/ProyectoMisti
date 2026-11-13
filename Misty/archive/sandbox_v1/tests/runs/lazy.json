@@ -1,0 +1,134 @@
+{
+ "name": "lazy",
+ "policy": "lazy",
+ "seed": 0,
+ "completed": true,
+ "story_state": "completed",
+ "day": 7,
+ "time_token": 20,
+ "optional_done": [],
+ "main_done": [
+  "m_arrival",
+  "m_backpack",
+  "m_d1_dinner",
+  "m_dream",
+  "m_excursion",
+  "m_excursion_return",
+  "m_farewell",
+  "m_meet_friends",
+  "m_planning",
+  "m_volcano_lesson",
+  "m_wake"
+ ],
+ "decisions": {
+  "friends_first": "valentina",
+  "lesson_quiz": "correcta",
+  "map_source": "valentina",
+  "prep_level": "parcial",
+  "excursion_pick_1": "observar",
+  "excursion_pick_2": "basura",
+  "excursion_safety": "grupo",
+  "altitude_feeling": "mareo",
+  "dream_q1": "historia",
+  "dream_q2": "estructura",
+  "dream_q3": "peligros",
+  "dream_order": [
+   "historia",
+   "estructura",
+   "peligros"
+  ]
+ },
+ "knowledge": [
+  "que_es_volcan",
+  "partes_volcan",
+  "historia_misti",
+  "cuidado_entorno",
+  "riesgos_volcanicos"
+ ],
+ "inventory": [
+  "mapa",
+  "agua",
+  "comida",
+  "abrigo",
+  "gorro"
+ ],
+ "relationships": {
+  "valentina": 2,
+  "jair": 1,
+  "agustin": 1
+ },
+ "eco_actions": [
+  "misti_basura"
+ ],
+ "memories": [
+  "excursion",
+  "sueno"
+ ],
+ "ending": {
+  "friends": "mensaje",
+  "knowledge": "medio",
+  "eco": "algo",
+  "photo": false,
+  "agustin_close": false,
+  "dream_first": "historia",
+  "said_goodbye": false
+ },
+ "history": [
+  [
+   1,
+   "morning",
+   "m_arrival"
+  ],
+  [
+   1,
+   "evening",
+   "m_d1_dinner"
+  ],
+  [
+   2,
+   "morning",
+   "m_meet_friends"
+  ],
+  [
+   3,
+   "afternoon",
+   "m_volcano_lesson"
+  ],
+  [
+   4,
+   "afternoon",
+   "m_planning"
+  ],
+  [
+   4,
+   "evening",
+   "m_backpack"
+  ],
+  [
+   5,
+   "morning",
+   "m_excursion"
+  ],
+  [
+   5,
+   "afternoon",
+   "m_excursion_return"
+  ],
+  [
+   5,
+   "evening",
+   "m_dream"
+  ],
+  [
+   6,
+   "morning",
+   "m_wake"
+  ],
+  [
+   7,
+   "afternoon",
+   "m_farewell"
+  ]
+ ],
+ "catalog_problems": []
+}

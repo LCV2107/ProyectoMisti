@@ -1,0 +1,15 @@
+﻿Ren'Py 8.5.3.26051504 lint report, generated at: Fri Nov 13 11:12:07 2026
+
+game/00renforge_session_0e29e594dda67f509088d8851910c3b2.rpy:1 The init priority (-1500) is not in the -999 to 999 range.
+
+
+Statistics:
+
+The game contains 52 dialogue blocks, containing 631 words and 3,564
+characters, for an average of 12.1 words and 69 characters per block.
+
+The game contains 2 menus, 0 images, and 38 screens.
+
+
+Lint is not a substitute for thorough testing. Remember to update Ren'Py
+before releasing. New releases fix bugs and improve compatibility.
